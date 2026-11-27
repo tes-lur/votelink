@@ -1,0 +1,21 @@
+node_modules/
+client/dist/
+
+.env
+.env.*
+!.env.example
+
+server/votelink.db
+server/votelink.db-*
+server/cert*.pem
+server/tmp/
+uploads/*
+
+*.csv
+*.xlsx
+/account iof sys.txt
+/roster*
+/positions_data.json
+/positions_list.html
+/import_positions.*
+/votelink/
